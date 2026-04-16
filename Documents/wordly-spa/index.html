@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordly - Dictionary SPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Wordly</h1><p>Your Single Page Dictionary</p></header>
+  <main>
+    <form id="searchForm">
+      <label for="wordInput" class="sr-only">Enter a word</label>
+      <input type="text" id="wordInput" placeholder="Search for a word..." required aria-label="Word to search">
+      <button type="submit">Search</button>
+    </form>
+    <section id="results" aria-live="polite"></section>
+    <section id="favorites"><h2>Saved Words</h2><ul id="favoritesList"></ul></section>
+    <div id="error" class="error" role="alert" aria-live="assertive"></div>
+    <div id="loading" class="loading" hidden>Loading...</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

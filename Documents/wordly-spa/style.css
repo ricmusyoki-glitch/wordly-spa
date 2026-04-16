@@ -1,0 +1,26 @@
+:root { --primary: #2563eb; --error: #dc2626; --bg: #f8fafc; --card: #fff; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: var(--bg); color: #1e293b; margin: 0; padding: 1rem; }
+header { text-align: center; margin-bottom: 2rem; }
+h1 { color: var(--primary); margin: 0; }
+main { max-width: 700px; margin: 0 auto; }
+#searchForm { display: flex; gap: 0.5rem; margin-bottom: 2rem; }
+#wordInput { flex: 1; padding: 0.75rem; border: 2px solid #cbd5e1; border-radius: 8px; font-size: 1rem; }
+#wordInput:focus { outline: none; border-color: var(--primary); }
+button { padding: 0.75rem 1.5rem; background: var(--primary); color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; transition: transform 0.1s; }
+button:hover { background: #1d4ed8; transform: translateY(-1px); }
+.word-card { background: var(--card); padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+.word-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.phonetic { color: #64748b; font-style: italic; }
+.audio-btn, .save-btn { background: #e2e8f0; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; }
+.save-btn.saved { background: #fbbf24; color: #78350f; }
+.definition { margin: 1rem 0; }
+.part-of-speech { color: var(--primary); font-weight: 600; }
+.synonyms { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+.synonym-tag { background: #dbeafe; color: #1e40af; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.875rem; }
+.error { color: var(--error); background: #fee2e2; padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+.loading { text-align: center; color: #64748b; }
+.sr-only { position: absolute; left: -10000px; }
+#favoritesList { list-style: none; padding: 0; }
+#favoritesList li { padding: 0.5rem; cursor: pointer; border-radius: 6px; }
+#favoritesList li:hover { background: #e2e8f0; }
